@@ -1,0 +1,4 @@
+
+# versão remota do programa
+VERSAO_LOCAL = "1.0.1"
+  
